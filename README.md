@@ -28,3 +28,7 @@ BEGIN
 
     CALL MorningSyncMeeting()
 END
+
+### Operational Terms
+
+- **Patch** – A small software update released to fix a bug or improve an existing feature.
