@@ -4,6 +4,7 @@
 # identify and fix the original operational term for each scrambled word
 
 BEGIN
+    # dialogue simulation part outputs by the function 'PRINT'
     FUNCTION MorningSyncMeeting()
         
         PRINT "Team Lead: Good morning team, let's review current system status."
