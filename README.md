@@ -27,4 +27,11 @@ BEGIN
     END FUNCTION
 
     CALL MorningSyncMeeting()
+
+    ---
+
+## Additional Operational Terms
+
+- **Patch** – A small software update designed to fix bugs, improve performance, or address security issues.
+- **Sandbox** – A safe, isolated environment where developers can test programs without affecting the main system.
 END
