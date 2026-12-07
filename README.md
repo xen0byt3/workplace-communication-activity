@@ -28,3 +28,5 @@ BEGIN
 
     CALL MorningSyncMeeting()
 END
+
+The term "patch" means a small software update designed to fix a bug, improve functionality, or address a security issue.
