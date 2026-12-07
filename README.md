@@ -28,3 +28,5 @@ BEGIN
 
     CALL MorningSyncMeeting()
 END
+
+Sandbox – An isolated environment where users can safely test programs or applications without affecting the main system.
