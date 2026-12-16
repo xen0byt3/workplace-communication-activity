@@ -5,6 +5,8 @@
 
 BEGIN
     FUNCTION MorningSyncMeeting()
+
+
         
         PRINT "Team Lead: Good morning team, let's review current system status."
 
