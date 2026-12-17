@@ -28,3 +28,5 @@ BEGIN
 
     CALL MorningSyncMeeting()
 END
+
+# The term 'Bug' means 'Problem or error in software'
